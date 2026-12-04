@@ -9,6 +9,10 @@ Historical replay uses dated inputs available before the breakthrough, strips id
 
 Score each hypothesis separately for mechanistic plausibility, practical usefulness, evidence quality, prior-art overlap, specificity, testability and cost of falsification. Track invalid ideas and duplicate rate. Review inter-rater agreement. Do not claim improvement before measured results.
 
+## Exploration ablation
+
+Keep A (unassisted), B (TRIZ), C (standard skill), D (operators without historical examples). Add E (same standard skill with experimental exploration), F (Creative Multiverse-inspired sampling without historical operators) and optional E variants removing attractor mapping, tail threshold, coverage preference or protected investigation. Match budgets, access and model; pre-register seeds, thresholds (0.20/0.10/0.05), number of sampled paths and stopping rules. Do not select thresholds after observing test outcomes. Blind reviewers to arm and typicality estimates. Measure distinct mechanism count, feasible and useful hypothesis yield per budget, prior-art duplication, disconfirmation rate, coverage of meaningful cells, and downstream test results. Coverage and rarity are diagnostic only. Include failed cases and publish negative results. No exploration superiority is assumed.
+
 ## Milestones
 1. Twelve claim-level verified cases with independent review and negative controls.
 2. Pilot matched comparison on held-out challenges; publish prompts, scoring rubric and all outcomes.
