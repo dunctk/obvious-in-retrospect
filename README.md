@@ -30,12 +30,19 @@ An open-source experimental Agent Skill for systematic invention and discovery. 
 
 We want AI agents to use these operators to generate technically plausible, useful and testable hypotheses, rather than simply brainstorm familiar ideas.
 
+## How the skill works
+
+The historical operator library supplies transformations such as objective switching, causal reversal and constraint separation. An optional experimental exploration mode adapts attractor mapping, verbalized sampling, asymmetric novelty and reproducible selection from [Creative Multiverse](https://github.com/marketingskills/creative-multiverse), with a simple operator/dimension coverage ledger inspired by quality-diversity research. Conventional solutions remain as baselines. All hypotheses must pass the same evidence, prior-art, feasibility and falsification gates.
+
+The exploration script uses Python 3.9+ and the standard library only. See [the exploration workflow](references/exploration.md) for a runnable input example. Run tests with `python3 -m unittest discover -s tests -v`. Sampling explores model outputs; it does not directly access latent representations or prove novelty.
+
 ## Start here
 
 - [SKILL.md](SKILL.md): the portable agent workflow.
 - [Operator library](references/operators.md): candidate reasoning procedures.
 - [Historical corpus](references/cases.jsonl): structured seed cases and research leads.
 - [Evidence protocol](references/evidence.md): primary sources, uncertainty and contribution standards.
+- [Experimental exploration](references/exploration.md): seeded sampling and discovery-space coverage.
 - [Evaluation plan](benchmarks/README.md): matched baselines and independent validation.
 
 ## Research principles
