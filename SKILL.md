@@ -13,6 +13,8 @@ Default to the standard workflow below. For stubborn problems, repeated conventi
 
 For complex problems where partial findings can build on one another, use [cumulative discovery](references/cumulative-discovery.md). Run bounded independent strategy passes, record partial results and failures in a shared ledger, cross-pollinate compatible mechanisms, and reserve effort for critical review and objective verification. Start with a simple brainstorm–execute–review loop; add multiple agents or evolutionary search only when justified and available.
 
+For problems dominated by entrenched assumptions, use the optional [cognitive annealing protocol](references/cognitive-annealing.md): prepare an immutable factual lock, provisionally relax one revisable assumption per path, explore remote-domain analogies and alternative representations, then cool by restoring or explicitly testing every relaxed condition. All candidates return to normal evidence and verification gates. Never relax safety, facts or hard constraints; felt insight is not evidence.
+
 ## Workflow
 
 1. Define the problem, beneficiary, current approach, constraints, objective, evidence and evaluation criteria. Separate facts from assumptions. State missing information.
@@ -31,6 +33,7 @@ For complex problems where partial findings can build on one another, use [cumul
 - [Experimental exploration](references/exploration.md): attractors, verbalized sampling, seeded selection and coverage ledger.
 - [Cumulative discovery](references/cumulative-discovery.md): shared research notes, problem variants, synthesis, budget and verification.
 - [AI discovery research](references/ai-discovery-research.md): published methods and contemporary case sources.
+- [Cognitive annealing](references/cognitive-annealing.md): assumption relaxation, associative exploration and cooling audit.
 - [Evaluation](benchmarks/README.md): controls and test design.
 
 Use relevant cases to inspire transformations, not as analogies that substitute for evidence. Avoid relying on famous success stories as proof. Do not make external commitments or conduct risky experiments without authorization.
