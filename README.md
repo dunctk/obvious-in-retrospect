@@ -2,6 +2,8 @@
 
 *Discover what will seem obvious tomorrow.*
 
+![AI-generated illustration of Richard Trevithick and his early steam engine emerging from darkness in amber and cobalt light](assets/obvious-in-retrospect-cover.jpg)
+
 ## Install
 
 ```bash
