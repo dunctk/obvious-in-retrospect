@@ -17,6 +17,10 @@ Keep A (unassisted), B (TRIZ), C (standard skill), D (operators without historic
 
 Compare standard and exploration-enabled skill with a simple brainstorm–execute–review loop, then with the cumulative ledger, problem variants, cross-pollination and adaptive effort. Match total budget, tools, model and verification reserve. Include independent passes without exchange as a control, plus a no-history condition. Count objectively verified partial and final results, distinct mechanisms, failed paths, evidence-backed synthesis, cost and review failures. Report whether a synthesis contributed a new mechanism rather than merely restating its parents. Keep known-answer reproductions separate from prospective open problems. Do not equate code tests or ledger validation with discovery performance.
 
+## Cognitive annealing ablation
+
+Compare existing exploration at equal budget with staged assumption relaxation, representation shifts and cooling. Include fixed-typicality sampling as a control and ablate relaxation and representation changes separately. Pre-register seeds, thresholds, budgets and criteria. Blind reviewers to novelty language and sampling history. Measure distinct mechanisms, evidence-supported useful hypothesis yield, constraint violations, false insights, prior-art duplication, conditional claims incorrectly promoted and downstream verification outcomes. Treat the neuroscience as inspiration only; do not infer biological equivalence or validated efficacy from unit tests.
+
 ## Milestones
 1. Twelve claim-level verified cases with independent review and negative controls.
 2. Pilot matched comparison on held-out challenges; publish prompts, scoring rubric and all outcomes.
