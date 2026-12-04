@@ -2,6 +2,14 @@
 
 *Discover what will seem obvious tomorrow.*
 
+## Install
+
+```bash
+npx skills add dunctk/obvious-in-retrospect
+```
+
+Then ask your agent to use `$obvious-in-retrospect` to investigate an unsolved problem.
+
 ## The engine that changed the question
 
 In the late eighteenth century, steam engines were already transforming industry. James Watt's separate condenser had made them more economical, but the engines used to pump water from Cornish mines were still substantial stationary machines.
