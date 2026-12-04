@@ -38,6 +38,8 @@ The exploration script uses Python 3.9+ and the standard library only. See [the 
 
 For harder problems, an optional cumulative discovery mode builds on partial findings from separate research paths. It combines independent strategy passes, shared research notes, cross-pollination, simpler precursor problems and budgeted verification. A single agent can run the workflow; multiple agents and automated evolutionary search are optional. See [cumulative discovery](references/cumulative-discovery.md).
 
+An optional [cognitive annealing mode](references/cognitive-annealing.md) alternates broad associative exploration with explicit assumption-restoration and rigorous evaluation. It is inspired by research on creative cognition and simulated annealing, not a model of psychedelic effects or a literal optimization algorithm.
+
 ## Start here
 
 - [SKILL.md](SKILL.md): the portable agent workflow.
@@ -46,6 +48,7 @@ For harder problems, an optional cumulative discovery mode builds on partial fin
 - [Evidence protocol](references/evidence.md): primary sources, uncertainty and contribution standards.
 - [Experimental exploration](references/exploration.md): seeded sampling and discovery-space coverage.
 - [Cumulative discovery](references/cumulative-discovery.md): research ledger, cross-pollination and verification.
+- [Cognitive annealing](references/cognitive-annealing.md): staged exploration and cooling audit.
 - [Evaluation plan](benchmarks/README.md): matched baselines and independent validation.
 
 ## Research principles
@@ -78,3 +81,16 @@ MIT licensed. Third-party archival materials retain their own rights.
 - [Illuminating search spaces with MAP-Elites](https://arxiv.org/abs/1504.04909) — quality-diversity search inspiration.
 
 See [research notes and reproducibility limits](references/ai-discovery-research.md). These studies inspire our methods; they do not establish that our skill improves discovery outcomes.
+
+### Creative cognition and annealing
+
+- [Psychedelic agents in creative problem-solving (1966)](https://pubmed.ncbi.nlm.nih.gov/5942087/) — early exploratory study with limited controls.
+- [REBUS and the Anarchic Brain (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6588209/) — theoretical relaxation of high-level priors.
+- [Updating the dynamic framework of thought (2020)](https://pubmed.ncbi.nlm.nih.gov/32160951/) — creative generation and evaluation.
+- [Spontaneous and deliberate creative cognition during and after psilocybin exposure (2021)](https://www.nature.com/articles/s41398-021-01335-5) — subjective insight and deliberate performance may diverge.
+- [LSD and creativity (2022)](https://pubmed.ncbi.nlm.nih.gov/35105186/) — novelty and semantic distance versus utility and convergent thinking.
+- [Psychedelics as potential catalysts of scientific creativity and insight (2022)](https://doi.org/10.1177/20503245221097649) — exploratory review.
+- [An integrated theory of false insights and beliefs under psychedelics (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11332244/) — risk of treating felt insight as truth.
+- [Optimization by simulated annealing (1983)](https://doi.org/10.1126/science.220.4598.671) — inspiration for staged exploration and selection.
+
+These are research inspirations, not evidence that the AI protocol works or advice about substance use. See [the cognitive annealing protocol](references/cognitive-annealing.md) for limitations.
