@@ -11,6 +11,8 @@ Produce testable hypotheses, not a list of clever-sounding ideas. Historical exa
 
 Default to the standard workflow below. For stubborn problems, repeated conventional answers, explicit requests for divergent discovery or controlled experiments, use the optional [exploration workflow](references/exploration.md). Map conventional attractors as baselines, sample distinct low-typicality paths with recorded seeds, prioritize underexplored operator/dimension cells and protect a bounded investigation budget. Concentrate novelty in one transformation of established facts; derive causal and second-order consequences. Return every surviving hypothesis to the same evidence and validation gates. Never confuse model-verbalized typicality with feasibility, truth or actual novelty.
 
+For complex problems where partial findings can build on one another, use [cumulative discovery](references/cumulative-discovery.md). Run bounded independent strategy passes, record partial results and failures in a shared ledger, cross-pollinate compatible mechanisms, and reserve effort for critical review and objective verification. Start with a simple brainstorm–execute–review loop; add multiple agents or evolutionary search only when justified and available.
+
 ## Workflow
 
 1. Define the problem, beneficiary, current approach, constraints, objective, evidence and evaluation criteria. Separate facts from assumptions. State missing information.
@@ -27,6 +29,8 @@ Default to the standard workflow below. For stubborn problems, repeated conventi
 - [Cases](references/cases.jsonl): structured seed cases; check source status before treating historical details as evidence.
 - [Evidence protocol](references/evidence.md): primary-source and inference standards.
 - [Experimental exploration](references/exploration.md): attractors, verbalized sampling, seeded selection and coverage ledger.
+- [Cumulative discovery](references/cumulative-discovery.md): shared research notes, problem variants, synthesis, budget and verification.
+- [AI discovery research](references/ai-discovery-research.md): published methods and contemporary case sources.
 - [Evaluation](benchmarks/README.md): controls and test design.
 
 Use relevant cases to inspire transformations, not as analogies that substitute for evidence. Avoid relying on famous success stories as proof. Do not make external commitments or conduct risky experiments without authorization.
