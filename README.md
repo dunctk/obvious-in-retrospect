@@ -36,6 +36,8 @@ The historical operator library supplies transformations such as objective switc
 
 The exploration script uses Python 3.9+ and the standard library only. See [the exploration workflow](references/exploration.md) for a runnable input example. Run tests with `python3 -m unittest discover -s tests -v`. Sampling explores model outputs; it does not directly access latent representations or prove novelty.
 
+For harder problems, an optional cumulative discovery mode builds on partial findings from separate research paths. It combines independent strategy passes, shared research notes, cross-pollination, simpler precursor problems and budgeted verification. A single agent can run the workflow; multiple agents and automated evolutionary search are optional. See [cumulative discovery](references/cumulative-discovery.md).
+
 ## Start here
 
 - [SKILL.md](SKILL.md): the portable agent workflow.
@@ -43,6 +45,7 @@ The exploration script uses Python 3.9+ and the standard library only. See [the 
 - [Historical corpus](references/cases.jsonl): structured seed cases and research leads.
 - [Evidence protocol](references/evidence.md): primary sources, uncertainty and contribution standards.
 - [Experimental exploration](references/exploration.md): seeded sampling and discovery-space coverage.
+- [Cumulative discovery](references/cumulative-discovery.md): research ledger, cross-pollination and verification.
 - [Evaluation plan](benchmarks/README.md): matched baselines and independent validation.
 
 ## Research principles
@@ -56,3 +59,22 @@ Our north star is independently validated novel and useful hypotheses generated 
 Early research prototype. Candidate operators are not yet validated. Historical seed cases are research leads, not a verified corpus.
 
 MIT licensed. Third-party archival materials retain their own rights.
+
+## Research and references
+
+### Modern AI-assisted mathematical discovery
+
+- [AlphaEvolve: A coding agent for scientific and algorithmic discovery (2025)](https://arxiv.org/abs/2506.13131) — evolutionary generation and objective evaluation. Open implementations to investigate: [OpenEvolve](https://github.com/algorithmicsuperintelligence/openevolve) and [ShinkaEvolve](https://arxiv.org/abs/2509.19349).
+- [Autonomous disproofs of the Erdős unit distance conjecture with GPT-5.5 Pro (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13732072/) — a public-model brainstorm, execute and review workflow. [Code and proofs](https://github.com/yichenhuang/unit-distance). The task was framed as a disproof after the original result, which limits novelty conclusions.
+- [Autonomous Mathematical Discovery in an Open-World Multi-Agent Environment (The Station, 2026)](https://arxiv.org/abs/2608.23691) — shared literature and cumulative independent research. [Source code](https://github.com/dualverse-ai/station) and [research dialogues](https://dualverse-ai.github.io/station_data_v2/).
+- [Advancing Mathematics Research with AI-Driven Formal Proof Search (2026)](https://arxiv.org/abs/2605.22763) — feedback-guided formal proof search and objective verification.
+- [Microsoft Research: Solving the KLS conjecture (2026)](https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture/) — parallel research trajectories, human guidance and recursive improvement.
+- [OpenAI: On the Navier–Stokes Millennium Prize Problem (2026)](https://openai.com/index/navier-stokes-solution/) — problem variants, precursor problems and exchange of partial insights; the reported result used an internal model and substantial compute, not a directly reproducible recipe.
+
+### Exploration and inventive reasoning
+
+- [Creative Multiverse](https://github.com/marketingskills/creative-multiverse) — attractor mapping, asymmetric exploration and mechanical selection.
+- [Verbalized Sampling](https://arxiv.org/abs/2510.01171) — prompt-level distributional exploration.
+- [Illuminating search spaces with MAP-Elites](https://arxiv.org/abs/1504.04909) — quality-diversity search inspiration.
+
+See [research notes and reproducibility limits](references/ai-discovery-research.md). These studies inspire our methods; they do not establish that our skill improves discovery outcomes.
